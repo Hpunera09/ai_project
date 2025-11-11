@@ -1,0 +1,9 @@
+transformers>=4.30.0
+datasets
+peft
+bitsandbytes
+accelerate
+sentence-transformers
+faiss-cpu
+gradio
+torch
